@@ -1,0 +1,9 @@
+torch
+torchvision
+timm
+faiss-cpu
+einops
+wandb
+pyyaml
+scipy
+pillow

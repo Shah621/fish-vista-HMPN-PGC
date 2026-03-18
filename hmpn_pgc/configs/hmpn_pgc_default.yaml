@@ -1,0 +1,35 @@
+model:
+  backbone_name: "maxvit_tiny_tf_224.in1k"
+  pretrained: true
+  n_species: 1758
+  n_id_traits: 4
+  n_seg_traits: 9
+  img_size: 448
+
+training:
+  epochs: 100
+  base_lr: 0.0001
+  backbone_lr: 0.00001
+  weight_decay: 0.05
+  batch_size: 64
+  warmup_epochs: 10 
+
+loss_weights:
+  lambda_id: 1.0
+  lambda_seg: 2.0
+  lambda_phylo: 0.3
+  lambda_align: 0.1
+  lambda_boost: 0.5
+
+wslp:
+  k_neighbors: 15
+  gamma: 0.4
+  beta: 5.0
+  update_freq_epochs: 5
+  pos_threshold: 0.85
+  neg_threshold: 0.15
+
+stpm:
+  n_proto: 8
+  dim: 256
+  alpha_ema: 0.99

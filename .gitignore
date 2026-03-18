@@ -1,0 +1,28 @@
+# Data and environment
+data/
+__pycache__/
+*.pyc
+.venv/
+venv/
+ENV/
+.env
+
+# Model checkpoints and embedded features
+*.pt
+*.pth
+*.h5
+features.pt
+knn_indices.npy
+knn_similarities.npy
+
+# Previous codebase & analysis documents (not required for new architecture)
+Fish-Vista/
+HMPN_PGC_FishVista_Analysis.docx
+hmpn_pgc.txt
+read_docx.py
+
+# IDE / OS specific
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
